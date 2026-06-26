@@ -1,0 +1,10 @@
+[
+  {
+    "Id": 1,
+    "Username": "Hari",
+    "Email": "hari@test.com",
+    "PasswordHash": "$2a$11$MJQUDQmHFRKEBhphCt6H/e4OrPrr11l5CzV4ONmXGSte9uo4q./5u",
+    "CreatedAt": "2026-04-21T21:29:32.6567731Z",
+    "LastLogin": null
+  }
+]
